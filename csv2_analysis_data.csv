@@ -1,0 +1,36 @@
+name,location,year,fees,score_acad,score_sport,score_facil,students,ratio,sex,isminority,area_school,area_play,rooms,computers,score_total
+Vasant Valley School,"Sector C, Vasant Kunj, Delhi",1990.0,219573,5.0,4.0,5.0,1097.0,20.0,Coed,no,323745.0,16187.0,109.0,208.0,14.0
+The Mothers International School,"Sri Aurobindo Marg, Delhi",1956.0,273000,3.0,3.0,4.0,2145.0,23.06,Coed,no,36138.0,22189.0,,,10.0
+Ahlcon International School,"Block F, Mayur Vihar Phase 1, Delhi",2001.0,120000,4.0,5.0,3.0,2295.0,16.88,Coed,yes,8093.0,1000.0,147.0,168.0,12.0
+Bal Bharati Public School,"Pitamura, Delhi",1984.0,91860,3.0,5.0,3.0,3000.0,138.06,Coed,no,,,,,11.0
+Springdales School,"South Campus, Moti Bagh, Delhi",1983.0,81420,4.0,4.0,3.0,2056.0,22.59,Coed,no,19910.0,8625.0,99.0,142.0,11.0
+Ganga International School,"Sawda, Delhi",2003.0,40000,3.0,4.0,4.0,360.0,12.41,Coed,no,24888.0,11950.0,58.0,20.0,11.0
+Modern School,"Todermal Road Area, Mandi House, Delhi",1920.0,111245,3.0,5.0,4.0,2741.0,24.92,Coed,no,101050.0,40000.0,105.0,182.0,12.0
+Convent of Jesus and Mary School,"Bangla Sahib Marg, Delhi",1919.0,60000,3.0,5.0,3.0,1500.0,138.06,Girls,yes,,,,,11.0
+Shiv Nadar School,"DLF Phase 1, Sector 26A, Gurugram",2011.0,396000,5.0,4.0,4.0,1000.0,9.0,Coed,no,,,,,13.0
+The Mann School,"Holambi Khurd Village, Delhi",1989.0,125208,4.0,5.0,5.0,1064.0,20.0,Coed,no,,,,122.0,14.0
+Manava Bharati India International School,"Panchsheel Park-South, Delhi",1974.0,96000,3.0,5.0,4.0,1387.0,35.0,Coed,no,25940.0,10025.0,84.0,96.0,12.0
+G. D. Goenka Public School,"Rohini, Delhi",2007.0,230000,5.0,5.0,3.0,3000.0,138.06,Coed,no,,,,,13.0
+The Frank Anthony Public School,"National Park,Lajpat Nagar 4, Delhi",1958.0,57540,3.0,2.0,2.0,1500.0,138.06,Coed,no,,,,,7.0
+Jagannath International School,"Pitampura, Delhi",2005.0,54320,3.0,4.0,5.0,729.0,17.36,Coed,no,5011.0,2474.0,53.0,28.0,12.0
+Faith Academy,"Prasad Nagar, Delhi",1964.0,78700,3.0,4.0,5.0,2900.0,29.9,Coed,yes,9915.0,,64.0,,12.0
+Excelsior American School,"DLF Garden Villas, Sector 43, Gurugram",2006.0,370000,5.0,3.0,5.0,1500.0,20.0,Coed,no,,,,,13.0
+CSKM Public School,"Asola Wild Life Sanctuary,Sat Bari, Delhi",1986.0,101000,4.0,3.0,5.0,1200.0,20.0,Coed,no,83014.0,,194.0,,12.0
+ST COLUMBAS SCHOOL,"Sector 4,Gole Market, Delhi",1941.0,102000,4.0,3.0,5.0,2200.0,138.06,Coed,yes,,,,,12.0
+SHYAMA PRASHAD VIDYALAYA SENIOR SECONDARY SCHOOL ,"Lodhi Estate, Delhi",1985.0,94000,3.0,2.0,4.0,400.0,11.11,Boys,no,,,,,9.0
+Don Bosco School,"Kakakaji, Delhi",1980.0,96000,4.0,4.0,4.0,2092.0,29.0,Boys,no,17684.0,8862.0,,,12.0
+PANCHSHEEL BALAK INTER COLLEGE,"Sector 93B, Noida",2010.0,27600,3.0,3.0,5.0,912.0,24.0,Boys,no,97125.0,12500.0,87.0,42.0,11.0
+ADARSH SENIOR SECONDARY SCHOOL,"Dhaulakuan,Samay Pur, Delhi",1971.0,36000,2.0,2.0,3.0,1585.0,36.02,Boys,no,12740.0,5880.0,42.0,,7.0
+MULTAN DAV SECONDARY SCHOOL,"Rajinder Nagar, Delhi",1949.0,48000,2.0,2.0,2.0,1500.0,138.06,Boys,no,,,,,6.0
+United English Medium School,"Ludlow Castle, Delhi",1975.0,24000,3.0,2.0,3.0,318.0,31.8,Boys,no,,,,15.0,8.0
+Goodley Public School,"Shalimar Bagh, Delhi",1979.0,56000,4.0,3.0,5.0,2413.0,24.13,Coed,no,7518.0,3189.0,109.0,89.0,12.0
+KHALSA GIRLS SENIOR SECONDARY SCHOOL,"Chuna Mandi,Paharganj, Delhi",1952.0,38400,2.0,2.0,3.0,336.0,67.2,Girls,yes,320.0,,28.0,11.0,7.0
+Rabea Girls Public school ,"Baradari,Chandni Chowk, Delhi",1973.0,60000,4.0,3.0,4.0,2251.0,21.85,Girls,yes,6167.0,,58.0,,11.0
+LADY IRWIN GIRLS SENIOR SECONDARY SCHOOL,"Hyderabad House, Delhi",1927.0,55000,4.0,5.0,3.0,3200.0,3200.0,Girls,yes,,,,,12.0
+St.Anthonys Girls Senior Secondary School,"Paharganj, Delhi",1934.0,60000,3.0,2.0,3.0,1500.0,55.56,Girls,yes,3928.0,490.0,25.0,,8.0
+S D PUBLIC SCHOOL,"Patel Nagar, Delhi",1993.0,30000,3.0,2.0,5.0,2162.0,31.33,Coed,no,8097.0,200.0,72.0,80.0,10.0
+Sant Nirankari Public School,"Govindpuri, Delhi",1981.0,30000,4.0,4.0,3.0,500.0,13.89,Coed,no,4089.0,929.0,31.0,22.0,11.0
+Mount Abu Public School,"Rohini, Delhi",1997.0,45000,3.0,3.0,4.0,1300.0,10.0,Coed,no,8090.0,,,,10.0
+Happy Home Public School,"Rohini, Delhi",1997.0,32000,5.0,5.0,4.0,2133.0,19.93,Coed,no,4515.0,2257.0,97.0,54.0,14.0
+DAYANAND MODEL SCHOOL,"Willson Square,Gole Market, Delhi",1957.0,51600,3.0,3.0,3.0,400.0,138.06,Girls,no,,,,,9.0
+GURU HARKRISHAN PUBLIC SCHOOL,"Gopal Nagar,Fateh Nagar, Delhi",1980.0,30000,2.0,2.0,4.0,837.0,18.6,Coed,yes,2376.0,931.0,54.0,23.0,8.0
